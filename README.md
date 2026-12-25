@@ -8,7 +8,7 @@ Kiến trúc, quy tắc đặt tên và boilerplate: xem `docs/Architecture_Boil
 2. Chuột phải Solution -> **Restore NuGet Packages** (gói `Microsoft.DXSDK.D3DX 9.29.952.8`, nằm trong `packages.config`).
    Nếu lỗi "missing NuGet package": *Tools > NuGet Package Manager > Package Manager Console* -> `Update-Package -reinstall`.
 3. Chọn cấu hình `Debug | x64` (hoặc `x86`) -> **F5**.
-4. Điều khiển: ← → đi, `A` giữ để chạy, `S` nhảy, ↓ ngồi, `1`/`2` đổi level small/big, `0` die.
+4. Điều khiển: A D đi, `S` nhảy, ↓ ngồi, `1`/`2` đổi level small/big, `0` die.
    Đi vào vùng portal để sang scene khác.
 
 Working directory của debugger đã đặt là `$(ProjectDir)` để đọc `mario-sample.txt`, `*.txt` và `textures\`.
