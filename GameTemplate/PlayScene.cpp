@@ -250,6 +250,27 @@ void CPlayScene::Update(DWORD dt)
 	// skip the rest if scene was already unloaded (Mario::Update might trigger PlayScene::Unload)
 	if (player == NULL) return; 
 
+	// 1. Rơi xuống vực
+	float px, py;
+	player->GetPosition(px, py);
+	if (py > 260 && player->GetState() != MARIO_STATE_DIE)
+		player->SetState(MARIO_STATE_DIE);
+
+	// 2. Chết 2 giây thì chơi lại màn
+	static ULONGLONG dieStart = 0;
+	if (player->GetState() == MARIO_STATE_DIE)
+	{
+		if (dieStart == 0)
+			dieStart = GetTickCount64();
+		else if (GetTickCount64() - dieStart > 2000)
+		{
+			dieStart = 0;
+			Unload();   // xoá hết object
+			Load();     // đọc lại file màn
+			return;
+		}
+	}
+
 	// Update camera to follow mario
 	float cx, cy;
 	player->GetPosition(cx, cy);
@@ -259,14 +280,21 @@ void CPlayScene::Update(DWORD dt)
 	cy -= game->GetBackBufferHeight() / 2;
 
 	if (cx < 0) cx = 0;
+	if (cy > 0) cy = 0;        // không nhìn xuống dưới mặt đất
+	if (cy < -230) cy = -230;  // không vượt mép trên ảnh nền
 
-	CGame::GetInstance()->SetCamPos(cx, 0.0f /*cy*/);
+	CGame::GetInstance()->SetCamPos(cx, cy);
 
 	PurgeDeletedObjects();
 }
 
 void CPlayScene::Render()
 {
+	float cx, cy;
+	CGame::GetInstance()->GetCamPos(cx, cy);
+	LPTEXTURE bg = CTextures::GetInstance()->Get(30);
+	CGame::GetInstance()->Draw(1400 - floor(cx), -14 - floor(cy), bg);  // nền vẽ trước
+
 	for (int i = 0; i < objects.size(); i++)
 		objects[i]->Render();
 }
