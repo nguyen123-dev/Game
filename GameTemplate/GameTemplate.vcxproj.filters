@@ -1,0 +1,184 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Filter Include="Engine">
+      <UniqueIdentifier>{863ade2f-9099-4e97-8b20-016474c9de39}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Gameplay">
+      <UniqueIdentifier>{30a450d5-91a0-406e-85ca-9cb45037c5bc}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Data">
+      <UniqueIdentifier>{681960be-f082-402f-a41d-1a5460039e80}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="packages.config" />
+    <None Include="brick.txt">
+      <Filter>Data</Filter>
+    </None>
+    <None Include="cloud.txt">
+      <Filter>Data</Filter>
+    </None>
+    <None Include="coin.txt">
+      <Filter>Data</Filter>
+    </None>
+    <None Include="goomba.txt">
+      <Filter>Data</Filter>
+    </None>
+    <None Include="mario-sample.txt">
+      <Filter>Data</Filter>
+    </None>
+    <None Include="mario.txt">
+      <Filter>Data</Filter>
+    </None>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="Animation.cpp">
+      <Filter>Engine</Filter>
+    </ClCompile>
+    <ClCompile Include="Animations.cpp">
+      <Filter>Engine</Filter>
+    </ClCompile>
+    <ClCompile Include="Brick.cpp">
+      <Filter>Gameplay</Filter>
+    </ClCompile>
+    <ClCompile Include="Coin.cpp">
+      <Filter>Gameplay</Filter>
+    </ClCompile>
+    <ClCompile Include="Collision.cpp">
+      <Filter>Engine</Filter>
+    </ClCompile>
+    <ClCompile Include="Game.cpp">
+      <Filter>Engine</Filter>
+    </ClCompile>
+    <ClCompile Include="GameObject.cpp">
+      <Filter>Gameplay</Filter>
+    </ClCompile>
+    <ClCompile Include="Goomba.cpp">
+      <Filter>Gameplay</Filter>
+    </ClCompile>
+    <ClCompile Include="Mario.cpp">
+      <Filter>Gameplay</Filter>
+    </ClCompile>
+    <ClCompile Include="Platform.cpp">
+      <Filter>Gameplay</Filter>
+    </ClCompile>
+    <ClCompile Include="PlayScene.cpp">
+      <Filter>Engine</Filter>
+    </ClCompile>
+    <ClCompile Include="Portal.cpp">
+      <Filter>Gameplay</Filter>
+    </ClCompile>
+    <ClCompile Include="SampleKeyEventHandler.cpp">
+      <Filter>Gameplay</Filter>
+    </ClCompile>
+    <ClCompile Include="Sprite.cpp">
+      <Filter>Engine</Filter>
+    </ClCompile>
+    <ClCompile Include="Sprites.cpp">
+      <Filter>Engine</Filter>
+    </ClCompile>
+    <ClCompile Include="Textures.cpp">
+      <Filter>Engine</Filter>
+    </ClCompile>
+    <ClCompile Include="Utils.cpp">
+      <Filter>Engine</Filter>
+    </ClCompile>
+    <ClCompile Include="debug.cpp">
+      <Filter>Engine</Filter>
+    </ClCompile>
+    <ClCompile Include="main.cpp">
+      <Filter>Engine</Filter>
+    </ClCompile>
+    <ClCompile Include="Star.cpp" />
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="Animation.h">
+      <Filter>Engine</Filter>
+    </ClInclude>
+    <ClInclude Include="AnimationFrame.h">
+      <Filter>Engine</Filter>
+    </ClInclude>
+    <ClInclude Include="Animations.h">
+      <Filter>Engine</Filter>
+    </ClInclude>
+    <ClInclude Include="AssetIDs.h">
+      <Filter>Engine</Filter>
+    </ClInclude>
+    <ClInclude Include="Brick.h">
+      <Filter>Gameplay</Filter>
+    </ClInclude>
+    <ClInclude Include="Coin.h">
+      <Filter>Gameplay</Filter>
+    </ClInclude>
+    <ClInclude Include="Collision.h">
+      <Filter>Engine</Filter>
+    </ClInclude>
+    <ClInclude Include="Game.h">
+      <Filter>Engine</Filter>
+    </ClInclude>
+    <ClInclude Include="GameObject.h">
+      <Filter>Gameplay</Filter>
+    </ClInclude>
+    <ClInclude Include="Goomba.h">
+      <Filter>Gameplay</Filter>
+    </ClInclude>
+    <ClInclude Include="KeyEventHandler.h">
+      <Filter>Engine</Filter>
+    </ClInclude>
+    <ClInclude Include="Mario.h">
+      <Filter>Gameplay</Filter>
+    </ClInclude>
+    <ClInclude Include="Platform.h">
+      <Filter>Gameplay</Filter>
+    </ClInclude>
+    <ClInclude Include="PlayScene.h">
+      <Filter>Engine</Filter>
+    </ClInclude>
+    <ClInclude Include="Portal.h">
+      <Filter>Gameplay</Filter>
+    </ClInclude>
+    <ClInclude Include="SampleKeyEventHandler.h">
+      <Filter>Gameplay</Filter>
+    </ClInclude>
+    <ClInclude Include="Scene.h">
+      <Filter>Engine</Filter>
+    </ClInclude>
+    <ClInclude Include="Sprite.h">
+      <Filter>Engine</Filter>
+    </ClInclude>
+    <ClInclude Include="Sprites.h">
+      <Filter>Engine</Filter>
+    </ClInclude>
+    <ClInclude Include="Texture.h">
+      <Filter>Engine</Filter>
+    </ClInclude>
+    <ClInclude Include="Textures.h">
+      <Filter>Engine</Filter>
+    </ClInclude>
+    <ClInclude Include="Utils.h">
+      <Filter>Engine</Filter>
+    </ClInclude>
+    <ClInclude Include="debug.h">
+      <Filter>Engine</Filter>
+    </ClInclude>
+    <ClInclude Include="Star.h" />
+  </ItemGroup>
+  <ItemGroup>
+    <Text Include="star.txt">
+      <Filter>Data</Filter>
+    </Text>
+    <Text Include="world1-1.txt">
+      <Filter>Data</Filter>
+    </Text>
+    <Text Include="tiles.txt">
+      <Filter>Data</Filter>
+    </Text>
+    <Text Include="pipes.txt">
+      <Filter>Data</Filter>
+    </Text>
+    <Text Include="boards.txt">
+      <Filter>Data</Filter>
+    </Text>
+  </ItemGroup>
+</Project>

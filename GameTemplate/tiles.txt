@@ -1,0 +1,16 @@
+# id  left top right bottom texture_id   (texture 30 = tiles.png)
+[SPRITES]
+# ? block
+90001	0	0	15	15	40
+# wood block
+90002	16	0	31	15	40
+# cloud platform
+90003	32	0	47	15	40
+# ground
+90004	48	0	63	15	40
+# brick
+90005	64	0	79	15	40
+# coin
+90006	80	0	95	15	40
+# transparent (collision only)
+90000	96	0	111	15	30
